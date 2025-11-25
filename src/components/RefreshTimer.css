@@ -1,0 +1,81 @@
+.timer-container {
+  background-color: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.timer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.timer-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.timer-label {
+  font-size: 0.875rem;
+  color: hsl(var(--muted-foreground));
+  margin: 0;
+}
+
+.timer-display {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: hsl(var(--primary));
+  min-width: 60px;
+}
+
+.timer-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.timer-button {
+  padding: 0.5rem 1rem;
+  border: 1px solid hsl(var(--border));
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.timer-button:hover:not(:disabled) {
+  background-color: hsl(var(--secondary));
+}
+
+.timer-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.timer-button-primary {
+  background-color: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  border-color: hsl(var(--primary));
+}
+
+.timer-button-primary:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.timer-progress {
+  height: 3px;
+  background-color: hsl(var(--border));
+  overflow: hidden;
+}
+
+.timer-progress-bar {
+  height: 100%;
+  background-color: hsl(var(--primary));
+  transition: width 1s linear;
+}

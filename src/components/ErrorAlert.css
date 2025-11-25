@@ -1,0 +1,62 @@
+.error-alert {
+  background-color: hsl(var(--destructive) / 0.1);
+  border: 1px solid hsl(var(--destructive));
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.error-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.error-message {
+  color: hsl(var(--foreground));
+  font-size: 0.875rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.error-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.error-button {
+  padding: 0.5rem 1rem;
+  border: 1px solid hsl(var(--destructive));
+  background-color: transparent;
+  color: hsl(var(--destructive));
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.error-button:hover {
+  background-color: hsl(var(--destructive) / 0.1);
+}
+
+.error-button-primary {
+  background-color: hsl(var(--destructive));
+  color: hsl(var(--destructive-foreground));
+}
+
+.error-button-primary:hover {
+  opacity: 0.9;
+}
